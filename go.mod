@@ -3,7 +3,7 @@ module github.com/psychoscope-io/psychoscope-core
 go 1.26.0
 
 require (
-	github.com/charmbracelet/bubbletea v1.3.10
+	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/charmbracelet/lipgloss v1.1.0
 	github.com/charmbracelet/x/ansi v0.10.1
 	github.com/psychoscope-io/psychoscope-proto v0.6.0
